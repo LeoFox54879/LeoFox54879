@@ -1,16 +1,29 @@
-## Hi there 👋
+# Yo, I'm LeoFox54879
 
-<!--
-**LeoFox54879/LeoFox54879** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student who loves CTFs and drones
 
-Here are some ideas to get you started:
+> Hey all! ML engineer • reading • learning Arabic & Thai
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- Rust & WebAssembly
+- Julia
+- JavaScript & Node.js
+- Zig
+- HTML & CSS
+- Python
+- C & Linux
+
+### Currently
+
+- 🔨 Building a Rust rewrite of something
+- 🧪 Exploring APIs
+- 📚 Learning Java and Kotlin
+
+### A few things about me
+
+- 🎯 Interested in performance and web performance
+- ⚡ Big on baking bread
+- 🔭 Currently building a notes app
+
+_Thanks for stopping by!_
